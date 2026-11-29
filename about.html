@@ -3,30 +3,32 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nabin Bhattarai | IT Professional, Educator & Nonprofit Founder</title>
-<meta name="description" content="Nabin Bhattarai: healthcare and systems IT professional, founder of Nepal Online School, yoga and Vedanta scholar, and aspiring spiritual care provider based in Queens, New York.">
+<title>Nabin Bhattarai | IT Support Specialist, Systems Administrator & Nonprofit Founder</title>
+<meta name="description" content="Nabin Bhattarai is an IT support specialist and systems administrator in Queens, New York, and the founder of Nepal Online School, a free education platform for Nepali students.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
 <style>
 :root{--navy:#0B192C;--gold:#C9A45C;--ivory:#FAF9F6;--ink:#1d2733;--muted:#5b6672}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--ivory);line-height:1.7}
 h1,h2,h3{font-family:'Playfair Display',Georgia,serif;line-height:1.2}
 a{color:inherit}
-nav{position:sticky;top:0;z-index:10;background:var(--navy);display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:center;padding:14px 16px}
-nav a{color:#e9e4d6;text-decoration:none;font-size:.9rem;font-weight:500}
-nav a:hover{color:var(--gold)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--gold);color:var(--navy);padding:10px 16px;border-radius:6px;font-weight:600;z-index:20}
+.skip:focus{left:8px}
+nav{position:sticky;top:0;z-index:10;background:var(--navy);display:flex;flex-wrap:wrap;gap:4px 22px;justify-content:center;padding:14px 16px}
+nav a{color:#e9e4d6;text-decoration:none;font-size:.9rem;font-weight:500;padding:2px 0}
+nav a:hover,nav a:focus{color:var(--gold)}
 .hero{background:linear-gradient(160deg,var(--navy),#16304f);color:var(--ivory);text-align:center;padding:96px 20px 88px}
 .hero h1{font-size:clamp(2.4rem,6vw,4rem);color:#fff}
-.hero .role{color:var(--gold);margin:14px 0 22px;font-weight:500;letter-spacing:.04em}
-.hero p{max-width:680px;margin:0 auto 14px;color:#d9dee5}
-.motto{font-family:'Playfair Display',serif;font-style:italic;color:var(--gold);margin-top:22px}
+.hero .role{color:var(--gold);margin:14px 0 22px;font-weight:500;letter-spacing:.03em}
+.hero p{max-width:700px;margin:0 auto 14px;color:#d9dee5}
 .loc{margin-top:10px;font-size:.9rem;color:#aab4c0}
 .btns{margin-top:30px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 .btn{display:inline-block;padding:12px 26px;border-radius:999px;text-decoration:none;font-weight:600;font-size:.95rem;border:2px solid var(--gold)}
 .btn.fill{background:var(--gold);color:var(--navy)}
 .btn.line{color:var(--gold)}
+.btn.navyline{color:var(--navy);border-color:var(--navy)}
 section{padding:72px 20px}
 section:nth-of-type(even){background:#fff}
 .wrap{max-width:960px;margin:0 auto}
@@ -46,48 +48,45 @@ section:nth-of-type(even) .card{background:var(--ivory)}
 .job li,.list li{margin-bottom:6px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .tags span{background:var(--navy);color:var(--ivory);font-size:.82rem;padding:5px 14px;border-radius:999px}
-.stats{display:flex;gap:16px;flex-wrap:wrap;margin:22px 0}
-.stat{flex:1;min-width:140px;text-align:center;background:var(--navy);color:#fff;border-radius:10px;padding:20px}
+.certs{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px;margin-top:12px}
+.certs li{background:#fff;border:1px solid #e8e2d3;border-left:3px solid var(--gold);border-radius:8px;padding:10px 14px;font-size:.93rem}
+.certs small{display:block;color:var(--muted)}
+.stat{display:inline-block;background:var(--navy);color:#fff;border-radius:10px;padding:18px 26px;margin:6px 0 20px;text-decoration:none}
 .stat b{display:block;font-family:'Playfair Display',serif;font-size:1.9rem;color:var(--gold)}
 .stat small{font-size:.85rem;color:#c3ccd6}
 blockquote{font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--navy);border-left:4px solid var(--gold);padding:6px 0 6px 22px;margin-top:26px}
 .note{font-size:.9rem;color:var(--muted);font-style:italic}
 footer{background:var(--navy);color:#aab4c0;text-align:center;padding:34px 20px;font-size:.9rem}
 footer b{color:var(--gold);font-weight:500}
+@media(max-width:600px){section{padding:52px 18px}.hero{padding:70px 18px 64px}nav{gap:2px 16px}nav a{font-size:.85rem}}
 </style>
 </head>
 <body>
-<nav>
-<a href="#home">Home</a><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#nos">Nepal Online School</a><a href="#yoga">Yoga &amp; Spirituality</a><a href="#service">Service</a><a href="#care">Spiritual Care</a><a href="#contact">Contact</a>
+<a class="skip" href="#main">Skip to main content</a>
+<nav aria-label="Main">
+<a href="#about">About</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#nos">Nepal Online School</a><a href="#yoga">Spirituality &amp; Service</a><a href="#contact">Contact</a>
 </nav>
 
 <header class="hero" id="home">
 <h1>Nabin Bhattarai</h1>
-<div class="role">Technology Professional &nbsp;·&nbsp; Founder of Nepal Online School &nbsp;·&nbsp; Yoga &amp; Spirituality Scholar</div>
-<p>Connecting technology, education and spirituality to serve humanity.</p>
-<p>I keep hospitals, nonprofits and communities running through technology, make education free for students across Nepal, and study how to care for people in their hardest moments.</p>
-<div class="motto">Learn. Serve. Inspire. Transform.</div>
+<div class="role">IT Support Specialist &amp; Systems Administrator &nbsp;·&nbsp; Founder of Nepal Online School</div>
+<p>I'm an IT support specialist and systems administrator based in Queens, New York. I founded Nepal Online School in 2017 to give Nepali students free access to lessons, study materials, and exam preparation. My graduate studies in yoga science and my community service have led me to prepare for Clinical Pastoral Education.</p>
 <div class="loc">Queens, New York, USA &nbsp;|&nbsp; Originally from Ilam, Nepal</div>
-<div class="btns"><a class="btn fill" href="#experience">View Experience</a><a class="btn line" href="#nos">Nepal Online School</a><a class="btn line" href="#contact">Contact Me</a></div>
+<div class="btns"><a class="btn fill" href="#experience">View Experience</a><a class="btn line" href="https://www.youtube.com/@nepalonlineschoolnonprofit">Watch Free Lessons</a><a class="btn line" href="#contact">Contact Me</a></div>
 </header>
 
+<main id="main">
 <section id="about"><div class="wrap">
 <h2>About Me</h2>
 <p>I grew up in a farming family in Ilam, in the eastern hills of Nepal. Watching my family work the land taught me honesty, humility and hard work. Sharing milk with our neighbours taught me the quiet joy of helping someone.</p>
-<p>That thread runs through everything I do. I have spent more than ten years in information technology, including three years inside a hospital, supporting clinical staff and protecting patient privacy. In 2017 I started Nepal Online School, which teaches students across Nepal for free. Alongside this I completed graduate study in Yoga Science, Sanskrit and Vedic traditions, and I volunteer with older adults and in my spiritual community.</p>
-<p>Today I live in New York, work as an IT Support Specialist and Systems Administrator, and am preparing for Clinical Pastoral Education (CPE) so that I can one day serve patients and families as a trained spiritual care provider.</p>
-</div></section>
-
-<section id="expertise"><div class="wrap">
-<h2>Areas of Expertise</h2>
-<div class="grid">
+<p>That thread runs through everything I do. I have spent more than ten years in information technology, including three years inside a hospital, supporting clinical staff and protecting patient privacy. Alongside this I completed graduate study in Yoga Science, Sanskrit and Vedic traditions, and I volunteer with older adults and in my spiritual community.</p>
+<p>Today I work as an IT Support Specialist and Systems Administrator in New York, and I am preparing for Clinical Pastoral Education (CPE) so that I can one day serve patients and families as a trained spiritual care provider.</p>
+<div class="grid" style="margin-top:30px">
 <div class="card"><h3>Information Technology</h3><p>Systems and network administration, Microsoft 365 and Entra ID, Active Directory, Intune, cybersecurity and healthcare IT.</p></div>
-<div class="card"><h3>Education</h3><p>Digital learning, free online education and educational technology.</p></div>
-<div class="card"><h3>Humanitarian Service</h3><p>Nonprofit leadership, community relief and companionship with older adults.</p></div>
-<div class="card"><h3>Yoga &amp; Meditation</h3><p>Yoga science, pranayama, meditation and yoga therapy studies.</p></div>
-<div class="card"><h3>Spirituality &amp; Philosophy</h3><p>Vedanta, Sanskrit, Vedic ritual and interfaith understanding.</p></div>
-<div class="card"><h3>Spiritual Care</h3><p>Compassionate listening, human dignity and the chaplaincy training path.</p></div>
-</div></div></section>
+<div class="card"><h3>Education</h3><p>Free online learning, digital education and educational technology.</p></div>
+<div class="card"><h3>Service &amp; Spiritual Care</h3><p>Nonprofit leadership, companionship with older adults, yoga, Vedanta and the chaplaincy training path.</p></div>
+</div>
+</div></section>
 
 <section id="experience"><div class="wrap">
 <h2>Professional Experience</h2>
@@ -96,7 +95,7 @@ footer b{color:var(--gold);font-weight:500}
 <div class="job"><h3>Founder, CTO &amp; CEO</h3><div class="meta">Nepal Online School (NOS) &nbsp;·&nbsp; Nepal &nbsp;·&nbsp; 2017 – Present</div>
 <ul><li>Founded and lead a free, nonprofit educational platform serving Nepali students.</li><li>Work with teachers, volunteers and students on content, technology and outreach.</li></ul></div>
 <div class="job"><h3>Network &amp; System Administrator / IT Team Leader</h3><div class="meta">Max International &nbsp;·&nbsp; Kathmandu, Nepal &nbsp;·&nbsp; Oct 2017 – Mar 2025</div>
-<ul><li>Led and mentored a 25-person support team serving 50+ client sites, including hospitals and other healthcare organizations.</li><li>Managed 2,500+ endpoints and 200+ servers across networks, servers and user support.</li><li>Handled confidential information and documented incidents for clean hand-off.</li></ul></div>
+<ul><li>Led and mentored a 25-person support team serving 50+ client sites, including hospitals and other healthcare organizations.</li><li>Managed 2,500+ endpoints and 200+ servers across client sites.</li><li>Handled confidential information and documented incidents so the next technician could pick up the work.</li></ul></div>
 <div class="job"><h3>System &amp; Network Administrator, Healthcare IT</h3><div class="meta">Sooriya Healthcare &amp; Diagnostic Center &nbsp;·&nbsp; Kathmandu, Nepal &nbsp;·&nbsp; Oct 2014 – Sep 2017</div>
 <ul><li>Supported clinical systems and EMR for doctors, nurses, laboratory, radiology and pharmacy in a hospital operating around the clock.</li><li>Protected patient privacy and responded calmly when systems affected patient care.</li></ul></div>
 <p class="note">Looking for my IT-focused portfolio? <a href="index.html">View the IT Support Portfolio</a>.</p>
@@ -116,31 +115,38 @@ footer b{color:var(--gold);font-weight:500}
 <li>Karmakanda Prashikshan (Vedic ritual training), Kathmandu</li>
 <li>Pre-Shastri (Sanskrit), Mahamati Prannath Sanskrit Vidyapeeth</li></ul></div>
 </div>
-<h3 style="margin:30px 0 4px;color:var(--navy)">Certifications</h3>
-<div class="tags"><span>CompTIA A+</span><span>CompTIA Network+</span><span>CompTIA Security+</span><span>CompTIA CySA+</span><span>Microsoft AZ-900</span><span>Microsoft AZ-104</span><span>Microsoft MD-102</span><span>Microsoft SC-200</span><span>Cisco CCNA (legacy)</span></div>
+<h3 style="margin:34px 0 0;color:var(--navy)">Certifications</h3>
+<ul class="certs">
+<li>CompTIA A+<small>CompTIA</small></li>
+<li>CompTIA Network+<small>CompTIA</small></li>
+<li>CompTIA Security+<small>CompTIA</small></li>
+<li>CompTIA Cybersecurity Analyst (CySA+)<small>CompTIA</small></li>
+<li>Microsoft Certified: Azure Fundamentals<small>Exam AZ-900</small></li>
+<li>Microsoft Certified: Azure Administrator Associate<small>Exam AZ-104</small></li>
+<li>Microsoft 365 Certified: Endpoint Administrator Associate<small>Exam MD-102</small></li>
+<li>Microsoft Certified: Security Operations Analyst Associate<small>Exam SC-200</small></li>
+<li>Cisco CCNA Routing and Switching<small>Expired September 2020</small></li>
+</ul>
+<p class="note" style="margin-top:14px">Verified badges: <a href="https://www.credly.com/users/nabin-bhattarai/badges">Credly profile</a>.</p>
 </div></section>
 
 <section id="nos"><div class="wrap">
 <h2>Nepal Online School</h2>
 <div class="sub">Education without barriers</div>
-<p>Nepal Online School (NOS) is a nonprofit initiative that provides free, quality education to students across Nepal through video lessons and open learning materials. Where a student lives, or what a family earns, should not decide whether they can learn.</p>
-<div class="stats"><div class="stat"><b>630K+</b><small>YouTube subscribers</small></div><div class="stat"><b>2017</b><small>Founded</b></small></div><div class="stat"><b>Free</b><small>For every learner</small></div></div>
-<p><strong>Programs:</strong> Class 1–12 · SEE · NEB · Lok Sewa Aayog · GK &amp; IQ · CMAT · University entrance · Bachelor's level · Banking exams · Computer education · English learning</p>
+<p>Nepal Online School (NOS) is a nonprofit initiative, founded in 2017, that provides free, quality education to students across Nepal. Where a student lives, or what a family earns, should not decide whether they can learn.</p>
+<a class="stat" href="https://www.youtube.com/@nepalonlineschoolnonprofit"><b>630,000+</b><small>YouTube subscribers, as of November 2026</small></a>
+<p><strong>What you can find:</strong> free video lessons, notes, exam practice and study guides for Class 1–12, SEE, NEB, Lok Sewa Aayog, GK &amp; IQ, CMAT, university entrance, bachelor's level, banking exams, computer education and English learning.</p>
 <p><strong>Mission:</strong> Make quality education freely accessible to every learner.<br><strong>Vision:</strong> An educated, empowered and digitally connected society.</p>
+<div class="btns" style="justify-content:flex-start"><a class="btn fill" href="https://www.youtube.com/@nepalonlineschoolnonprofit">Watch Free Lessons</a><a class="btn navyline" href="https://nepal-online-school1.github.io/nepal-online-school-website/">Visit the NOS Website</a></div>
 </div></section>
 
 <section id="yoga"><div class="wrap">
-<h2>Yoga, Meditation &amp; Spirituality</h2>
-<div class="sub">A journey toward inner awareness</div>
+<h2>Spirituality, Service &amp; Spiritual Care</h2>
+<div class="sub">Yoga, meditation and inner awareness</div>
 <p>My interest in yoga and spirituality began in childhood and grew into a lifelong path of study and practice: yoga science, naturopathy, meditation, pranayama, Sanskrit, Vedanta, anatomy, psychology and holistic well-being.</p>
-<p>To me, yoga is far more than exercise. It is a discipline of self-awareness, balance, compassion and understanding of human life. My roots are in Hindu philosophy, and I learn from and deeply respect Christian, Buddhist and other traditions. My aim is never to impose a belief, but to encourage understanding and respect for every person's spiritual journey.</p>
-<div class="tags"><span>Hatha</span><span>Raja</span><span>Karma</span><span>Bhakti</span><span>Jnana Yoga</span><span>Meditation</span><span>Pranayama</span><span>Vedanta</span><span>Sanskrit</span><span>Interfaith dialogue</span></div>
-<p style="margin-top:18px">I volunteer at Arunachala Ashrama, a contemplative community offering silent meditation, self-inquiry, Vedic chanting, Bhagavad Gita recitation and satsang.</p>
-</div></section>
+<p>To me, yoga is far more than exercise. It is a discipline of self-awareness, balance, compassion and understanding of human life. My roots are in Hindu philosophy, and I learn from and deeply respect Christian, Buddhist and other traditions. I volunteer at Arunachala Ashrama, a contemplative community offering silent meditation, self-inquiry, Vedic chanting, Bhagavad Gita recitation and satsang.</p>
 
-<section id="service"><div class="wrap">
-<h2>Humanitarian &amp; Community Service</h2>
-<div class="sub">Serving humanity with compassion</div>
+<div class="sub" style="margin-top:34px" id="service">Serving humanity with compassion</div>
 <ul class="list">
 <li><strong>Free education</strong> through Nepal Online School, for students from every background.</li>
 <li><strong>Companionship with older adults:</strong> years of regular visits to a care home near Pashupatinath Temple in Kathmandu, offering listening and dignity.</li>
@@ -148,15 +154,11 @@ footer b{color:var(--gold);font-weight:500}
 <li><strong>Technology for nonprofits:</strong> IT support for a spiritual and service organization in New York.</li>
 <li><strong>Family caregiving:</strong> about two years as primary caregiver for my father in hospital.</li>
 </ul>
-<blockquote>Sometimes the most meaningful thing we can offer is patient listening and a respectful presence.</blockquote>
-</div></section>
 
-<section id="care"><div class="wrap">
-<h2>Spiritual Care &amp; Chaplaincy</h2>
-<div class="sub">Compassionate presence</div>
+<div class="sub" style="margin-top:34px" id="care">Preparing for spiritual care and chaplaincy</div>
 <p>Years in hospitals, community service and contemplative study have led me toward professional spiritual care. I have seen how illness, grief and loneliness reach beyond what medicine alone can treat, and how much it matters to be heard without judgment.</p>
 <p>I am preparing to pursue Clinical Pastoral Education (CPE) so that I can learn this work properly: supervised, ethical and accountable. I know the limits of my current training, and I want to learn when to listen, when to refer, and how to work as part of a care team.</p>
-<div class="tags"><span>Clinical Pastoral Education</span><span>Hospital chaplaincy</span><span>Interfaith spiritual care</span><span>Grief &amp; bereavement</span><span>End-of-life care</span><span>Crisis support</span><span>Professional ethics</span></div>
+<div class="tags"><span>Clinical Pastoral Education</span><span>Hospital chaplaincy</span><span>Interfaith spiritual care</span><span>Grief &amp; bereavement</span><span>End-of-life care</span><span>Professional ethics</span></div>
 <p class="note" style="margin-top:16px">Long-term goal: to serve as a professionally trained chaplain. Chaplaincy is a path I am pursuing, not a current qualification.</p>
 <blockquote>Education empowers the mind, spirituality nurtures the heart, technology connects the world, and compassion gives meaning to human life.</blockquote>
 </div></section>
@@ -167,8 +169,9 @@ footer b{color:var(--gold);font-weight:500}
 <p>Queens, New York, USA<br>
 Email: <a href="mailto:bhattarairamp@gmail.com">bhattarairamp@gmail.com</a><br>
 LinkedIn: <a href="https://linkedin.com/in/bhattanabinrai">linkedin.com/in/bhattanabinrai</a><br>
-Credentials: <a href="https://www.credly.com/users/nabin-bhattarai/badges">Credly badges</a></p>
+YouTube: <a href="https://www.youtube.com/@nepalonlineschoolnonprofit">Nepal Online School</a></p>
 </div></section>
+</main>
 
 <footer><b>Nabin Bhattarai</b> &nbsp;·&nbsp; Learn. Serve. Inspire. Transform.<br>&copy; 2026</footer>
 </body>
